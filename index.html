@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rico Ardiansyah (BF667)</title>
+<meta name="claude:search" content="Portofolio pribadi pengembang AI audio dengan nama GitHub BF667. Memuat biografi dengan pendidikan (jurusan TKJ), hal yang disukai, dan kontak email, serta proyek dan teknologi. Tampilan gelap polos bergaya situs musisi tahun 2003: latar hitam, panel abu gelap bersudut tipis, teks krem, tautan oranye.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: latar hitam polos, satu panel abu gelap bersudut tipis. Nama besar rata kanan di atas panel, menu teks dipisah titik, kolom kiri gambar, kolom kanan isi. Tanpa hiasan. */
+:root {
+  --bg: #000000;
+  --panel: #161616;
+  --edge: #2A2A2A;
+  --ink: #F0E6BF;
+  --muted: #B3AA8C;
+  --link: #D64F17;
+  --link-hover: #FF7B3D;
+  --font: "Droid Serif", Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font); font-size: 13px; line-height: 1.5;
+  margin: 0;
+  padding-block: 20px 28px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 780px; margin: 0 auto; }
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--link-hover); }
+a:focus-visible { outline: 1px solid var(--link); outline-offset: 2px; }
+
+.head { text-align: right; padding: 0 4px 14px; }
+.head h1 { margin: 0; font-weight: 400; font-size: clamp(34px, 9vw, 56px); line-height: 1.05; color: var(--ink); overflow-wrap: anywhere; }
+nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 8px; margin-top: 10px; font-size: 17px; }
+nav a, nav a:visited { color: var(--ink); }
+nav a::before { content: "\00B7\00A0"; color: var(--ink); }
+nav a:last-child::after { content: "\00A0\00B7"; }
+nav a:hover { color: var(--link); }
+nav a.on { color: var(--link); }
+
+.panel { background: var(--panel); border: 1px solid var(--edge); border-radius: 6px; padding: 10px 14px 16px; }
+.row { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 18px; padding: 12px 0 4px; }
+.side img { display: block; width: 100%; max-width: 150px; aspect-ratio: 1; object-fit: cover; }
+h2 { margin: 4px 0 14px; font-size: 19px; font-weight: 700; color: var(--ink); }
+.main { min-width: 0; }
+.main p { margin: 0 0 12px; }
+.main ul { margin: 0 0 12px; padding-left: 18px; }
+.main li { margin-bottom: 3px; }
+b { color: #FFF4CC; }
+
+.proj { margin: 0 0 14px; }
+.proj .k { color: var(--muted); font-style: italic; }
+.proj p { margin: 2px 0 0; }
+
+.cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.cols h3 { margin: 0 0 4px; font-size: 13px; font-weight: 700; color: var(--ink); }
+.cols ul { margin: 0; }
+
+.jukebox { margin-top: 14px; background: var(--panel); border: 1px solid var(--edge); border-radius: 6px; padding: 10px 14px 12px; }
+.jukebox h2 { margin: 0 0 8px; font-size: 15px; }
+.jb-track { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.jb-btn { font: inherit; background: transparent; color: var(--link); border: 1px solid var(--edge); border-radius: 4px; padding: 3px 12px; cursor: pointer; min-width: 64px; }
+.jb-btn:hover { color: var(--link-hover); border-color: var(--link); }
+.jb-btn:focus-visible { outline: 1px solid var(--link); outline-offset: 2px; }
+.jb-info { min-width: 0; overflow-wrap: anywhere; }
+.jb-info .k { color: var(--muted); font-style: italic; }
+.jb-bar { display: flex; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
+.jb-bar input[type=range] { flex: 1 1 160px; min-width: 0; accent-color: var(--link); }
+.jb-bar .t { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.jb-vol { flex: 0 1 90px !important; }
+.jb-err { color: var(--muted); font-style: italic; margin: 6px 0 0; }
+.foot { text-align: right; font-style: italic; font-size: 12px; color: var(--ink); padding: 14px 4px 0; }
+
+@media (max-width: 640px) {
+  .row { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .side img { max-width: 100px; }
+  .cols { grid-template-columns: minmax(0, 1fr); }
+  .head { text-align: left; }
+  nav { justify-content: flex-start; }
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="head">
+    <h1>bf667</h1>
+    <nav>
+      <a href="#tentang">tentang</a>
+      <a href="#sekarang">sekarang</a>
+      <a href="#proyek">proyek</a>
+      <a href="#teknologi">teknologi</a>
+    </nav>
+  </div>
+
+  <div class="panel">
+    <div class="row" id="tentang">
+      <div class="side"><img src="img/g1.jpg" alt="Gambar 1"></div>
+      <div class="main">
+        <h2>biografi</h2>
+        <p><b>BF667</b> (dibaca bi-ef-enam-enam-tujuh) adalah <b>Rico Ardiansyah</b>, AI audio engineer yang fokus ke RVC, voice conversion, dan pemisahan audio.</p>
+        <p>Rico ngoding dibantu AI dan membangun banyak hal di <a href="https://github.com/terastudio-org">terastudio-org</a>. Ia selalu naik level di bidang AI dan software maker. Kalau GPU sedang butuh istirahat, ia main game.</p>
+        <p>Rico siswa SMK Negeri 1 Donorojo jurusan <b>TKJ (Teknik Komputer dan Jaringan)</b>, sekolah menengah kejuruan negeri di Donorojo, Kabupaten Pacitan, Jawa Timur. Sebelumnya ia lulusan SMPN 3 Punung dan SD Ploso 3.</p>
+        <p><b>Suka:</b></p>
+        <ul>
+          <li>Evangelion</li>
+          <li>Sonic the Hedgehog</li>
+          <li>Five Nights at Freddy's</li>
+          <li>Friday Night Funkin'</li>
+          <li>The Amazing Digital Circus</li>
+          <li>Murder Drones</li>
+        </ul>
+        <p>Boleh tanya soal RVC, UVR5, Python, Gradio, dan pentesting.</p>
+        <p><b>Kontak:</b></p>
+        <ul>
+          <li>Gmail: <a href="mailto:ricoardiansyahpersional@gmail.com">ricoardiansyahpersional@gmail.com</a></li>
+          <li>GitHub: <a href="https://github.com/BF667">github.com/BF667</a></li>
+          <li>Hugging Face: <a href="https://huggingface.co/Asukaa02">huggingface.co/Asukaa02</a></li>
+        </ul>
+        <p>Saya mencari kolaborator untuk AsukaRVC. Buka issue atau pull request di <a href="https://github.com/AsukaDrv/AsukaRVC">repositori AsukaRVC</a>, atau hubungi lewat kontak di atas.</p>
+      </div>
+    </div>
+
+    <div class="row" id="sekarang" hidden>
+      <div class="side"><img src="img/g2.jpg" alt="Gambar 2"></div>
+      <div class="main">
+        <h2>sedang dikerjakan</h2>
+        <ul>
+          <li><a href="https://github.com/AsukaDrv/AsukaRVC">AsukaRVC</a>, WebUI pembuat cover lagu AI. Saya mencari kolaborator dan bantuan untuk proyek ini.</li>
+          <li><a href="https://github.com/ArkanDash/Advanced-RVC-Inference">Advanced RVC Inference</a>, proyek inferensi RVC lanjutan.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row" id="proyek" hidden>
+      <div class="side"><img src="img/g3.jpg" alt="Gambar 3"></div>
+      <div class="main">
+        <h2>proyek pilihan</h2>
+        <div class="proj">
+          <b><a href="https://github.com/AsukaDrv/AsukaRVC">AsukaRVC</a></b> <span class="k">fork AICoverGen</span>
+          <p>WebUI untuk membuat cover lagu AI. Memisahkan vokal dari musik, mengonversi vokal dengan model RVC, mengatur pitch, dan mencampur audio. Ada juga pelatihan model dan notebook Colab. Lisensi MIT.</p>
+        </div>
+        <div class="proj">
+          <b><a href="https://github.com/uziproj/rvc">Simple RVC</a></b> <span class="k">organisasi uziproj</span>
+          <p>Alat voice conversion yang sederhana. Lebih dari 20 metode ekstraksi pitch (rmvpe, fcpe, crepe, harvest, dan lainnya), CLI, REST API dengan FastAPI, dan ekspor ONNX. Saya menulis <a href="https://github.com/uziproj/Simple-Plugin">plugin</a>-nya.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row" id="teknologi" hidden>
+      <div class="side"><img src="img/g4.jpg" alt="Gambar 4"></div>
+      <div class="main">
+        <h2>bahasa dan alat</h2>
+        <div class="cols">
+          <div><h3>bahasa</h3><ul><li>Python</li><li>JavaScript</li><li>R</li><li>HTML</li><li>CSS</li></ul></div>
+          <div><h3>kerangka dan AI</h3><ul><li>Gradio</li><li>Jupyter</li><li>React</li><li>.NET</li><li>Claude Code</li><li>Retype</li></ul></div>
+          <div><h3>sistem dan alur kerja</h3><ul><li>Linux dan Bash</li><li>Kali Linux</li><li>Git</li><li>GitHub</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="jukebox">
+    <h2>jukebox</h2>
+    <div class="jb-track">
+      <button type="button" class="jb-btn" id="jb-play">play</button>
+      <div class="jb-info"><b>Fly Me to the Moon (Ayanami version)</b> <span class="k">Megumi Hayashibara</span></div>
+    </div>
+    <div class="jb-bar">
+      <input type="range" id="jb-seek" min="0" max="1000" value="0" aria-label="Posisi lagu">
+      <span class="t" id="jb-time">0:00 / 0:00</span>
+      <input type="range" id="jb-vol" class="jb-vol" min="0" max="100" value="80" aria-label="Volume">
+    </div>
+    <p class="jb-err" id="jb-err" hidden>Lagunya tidak bisa dimuat.</p>
+    <audio id="jb-audio" src="audio/fly-me-to-the-moon.mp3" preload="metadata"></audio>
+  </div>
+
+  <div class="foot">bf667 last updated december 13, 2026</div>
+</div>
+
+<script>
+(function () {
+  var ids = ['tentang', 'sekarang', 'proyek', 'teknologi'];
+  function show() {
+    var h = (location.hash || '').slice(1);
+    if (ids.indexOf(h) < 0) h = ids[0];
+    ids.forEach(function (i) { document.getElementById(i).hidden = (i !== h); });
+    var links = document.querySelectorAll('nav a');
+    for (var k = 0; k < links.length; k++) {
+      var on = links[k].getAttribute('href') === '#' + h;
+      links[k].classList.toggle('on', on);
+      if (on) links[k].setAttribute('aria-current', 'page'); else links[k].removeAttribute('aria-current');
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', show);
+  show();
+})();
+</script>
+<script>
+(function () {
+  var a = document.getElementById('jb-audio');
+  var btn = document.getElementById('jb-play');
+  var seek = document.getElementById('jb-seek');
+  var vol = document.getElementById('jb-vol');
+  var time = document.getElementById('jb-time');
+  var err = document.getElementById('jb-err');
+  var dragging = false;
+  function fmt(s) {
+    if (!isFinite(s)) return '0:00';
+    var m = Math.floor(s / 60), r = Math.floor(s % 60);
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+  function paint() {
+    var d = a.duration || 0;
+    if (!dragging) seek.value = d ? Math.round(a.currentTime / d * 1000) : 0;
+    time.textContent = fmt(a.currentTime) + ' / ' + fmt(d);
+  }
+  a.volume = vol.value / 100;
+  btn.addEventListener('click', function () {
+    if (a.paused) {
+      var p = a.play();
+      if (p && p.catch) p.catch(function () { err.hidden = false; });
+    } else { a.pause(); }
+  });
+  a.addEventListener('play', function () { btn.textContent = 'pause'; });
+  a.addEventListener('pause', function () { btn.textContent = 'play'; });
+  a.addEventListener('ended', function () { btn.textContent = 'play'; a.currentTime = 0; paint(); });
+  a.addEventListener('timeupdate', paint);
+  a.addEventListener('loadedmetadata', paint);
+  a.addEventListener('error', function () { err.hidden = false; });
+  seek.addEventListener('input', function () { dragging = true; var d = a.duration || 0; time.textContent = fmt(seek.value / 1000 * d) + ' / ' + fmt(d); });
+  seek.addEventListener('change', function () { var d = a.duration || 0; a.currentTime = seek.value / 1000 * d; dragging = false; });
+  vol.addEventListener('input', function () { a.volume = vol.value / 100; });
+})();
+</script>
+
+</body>
+</html>
